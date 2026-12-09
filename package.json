@@ -1,0 +1,56 @@
+{
+  "name": "dsh-engineering-hub",
+  "version": "0.6.0",
+  "type": "module",
+  "description": "PCB / 电子设计审阅：KiCad PCB、BOM 位号/封装交叉核对、Gerber 阻焊/焊盘检查、版本差异、kicad-cli 制造级 DRC、层叠预览；未装引擎时明确报不可用。",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib/sexpr.js",
+    "lib/atomic.js",
+    "lib/kicad.js",
+    "lib/bom.js",
+    "lib/gerber.js",
+    "lib/gerber-parse.js",
+    "lib/review.js",
+    "lib/diff.js",
+    "lib/drc.js",
+    "lib/skill.js",
+    "tests/*.mjs",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": {
+    "name": "coreyleung"
+  },
+  "keywords": [
+    "dsh",
+    "pcb",
+    "kicad",
+    "gerber"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreyleung-art/dsh-engineering-hub.git"
+  },
+  "homepage": "https://github.com/coreyleung-art/dsh-engineering-hub#readme",
+  "bugs": {
+    "url": "https://github.com/coreyleung-art/dsh-engineering-hub/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "node": ">=20"
+  }
+}

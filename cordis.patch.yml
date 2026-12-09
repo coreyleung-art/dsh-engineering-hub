@@ -1,0 +1,7 @@
+# Engineering Hub bundle patch.
+# Host-only P0: PCB / BOM / Gerber review tools. It consumes `designHub` for
+# artifact registration and does not add a client panel.
+- insert:
+    - id: engineering-hub
+      name: 'dsh-engineering-hub'
+      config: {}
